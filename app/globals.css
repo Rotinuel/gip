@@ -1,0 +1,75 @@
+@import "tailwindcss";
+
+@theme {
+  --color-bg: #0d0a14;
+  --color-surface: #1a1426;
+  --color-surface-hover: #221b32;
+  --color-border: #2e2440;
+
+  --color-purple: #6b21d8;
+  --color-purple-light: #8b4ef0;
+  --color-gold: #d4a437;
+  --color-gold-light: #e8c168;
+  --color-lemon: #a3e635;
+  --color-danger: #e0524a;
+
+  --color-text: #f0ecf5;
+  --color-text-muted: #9a8fb0;
+
+  --font-display: "Space Grotesk", sans-serif;
+  --font-body: "Inter", sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+}
+
+body {
+  background: var(--color-bg);
+  color: var(--color-text);
+  font-family: var(--font-body);
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+.font-mono {
+  font-family: var(--font-mono);
+}
+
+.card {
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: 0.75rem;
+}
+
+.btn-primary {
+  background: var(--color-purple);
+  color: white;
+  border-radius: 0.5rem;
+  padding: 0.6rem 1.25rem;
+  font-weight: 600;
+  transition: background 0.15s ease;
+}
+.btn-primary:hover {
+  background: var(--color-purple-light);
+}
+
+.btn-gold {
+  background: var(--color-gold);
+  color: #1a1426;
+  border-radius: 0.5rem;
+  padding: 0.6rem 1.25rem;
+  font-weight: 600;
+  transition: background 0.15s ease;
+}
+.btn-gold:hover {
+  background: var(--color-gold-light);
+}
+
+.signal-buy {
+  border-left: 3px solid var(--color-lemon);
+}
+.signal-sell {
+  border-left: 3px solid var(--color-danger);
+}
+.signal-hold {
+  border-left: 3px solid var(--color-text-muted);
+}
